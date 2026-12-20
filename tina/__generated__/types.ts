@@ -7,13 +7,13 @@
     })
     return str
   }
-  export type Maybe<T> = T | null;
-export type InputMaybe<T> = Maybe<T>;
-export type Exact<T extends { [key: string]: unknown }> = { [K in keyof T]: T[K] };
-export type MakeOptional<T, K extends keyof T> = Omit<T, K> & { [SubKey in K]?: Maybe<T[SubKey]> };
-export type MakeMaybe<T, K extends keyof T> = Omit<T, K> & { [SubKey in K]: Maybe<T[SubKey]> };
-export type MakeEmpty<T extends { [key: string]: unknown }, K extends keyof T> = { [_ in K]?: never };
+  import type { TinaMarkdownContent } from 'tinacms/dist/rich-text';
+/** Internal type. DO NOT USE DIRECTLY. */
+type Exact<T extends { [key: string]: unknown }> = { [K in keyof T]: T[K] };
+/** Internal type. DO NOT USE DIRECTLY. */
 export type Incremental<T> = T | { [P in keyof T]?: P extends ' $fragmentName' | '__typename' ? T[P] : never };
+export type Maybe<T> = T | null;
+export type InputMaybe<T> = Maybe<T>;
 /** All built-in and custom scalars, mapped to their actual values */
 export type Scalars = {
   ID: { input: string; output: string; }
@@ -24,6 +24,8 @@ export type Scalars = {
   /** References another document, used as a foreign key */
   Reference: { input: any; output: any; }
   JSON: { input: any; output: any; }
+  /** A rich-text document, renderable by TinaMarkdown */
+  RichText: { input: TinaMarkdownContent; output: TinaMarkdownContent; }
 };
 
 export type SystemInfo = {
@@ -574,47 +576,47 @@ export type ProductMutation = {
   stock?: InputMaybe<Scalars['Float']['input']>;
 };
 
-export type SiteDataPartsFragment = { __typename: 'SiteData', hero?: { __typename: 'SiteDataHero', name?: string | null, enName?: string | null, tagline?: string | null, subTagline?: string | null, avatar?: string | null, pdfUrl?: string | null, contacts?: { __typename: 'SiteDataHeroContacts', email?: string | null, phone?: string | null, phoneNote?: string | null, github?: string | null, linkedin?: string | null, job104?: string | null } | null } | null, domains?: Array<{ __typename: 'SiteDataDomains', id?: string | null, title?: string | null, summary?: string | null, skills?: string | null } | null> | null, projects?: Array<{ __typename: 'SiteDataProjects', category?: string | null, title?: string | null, period?: string | null, image?: string | null, metricHighlight?: string | null, background?: string | null, role?: string | null, approach?: string | null, results?: string | null, reflection?: string | null } | null> | null, education?: Array<{ __typename: 'SiteDataEducation', school?: string | null, major?: string | null, period?: string | null, details?: string | null } | null> | null, timeline?: Array<{ __typename: 'SiteDataTimeline', date?: string | null, type?: string | null, title?: string | null, organization?: string | null, description?: string | null } | null> | null, resumeWeb?: { __typename: 'SiteDataResumeWeb', zhBio?: string | null, enSummary?: string | null } | null };
+export type SiteDataPartsFragment = { __typename: 'SiteData', hero: { __typename: 'SiteDataHero', name: string | null, enName: string | null, tagline: string | null, subTagline: string | null, avatar: string | null, pdfUrl: string | null, contacts: { __typename: 'SiteDataHeroContacts', email: string | null, phone: string | null, phoneNote: string | null, github: string | null, linkedin: string | null, job104: string | null } | null } | null, domains: Array<{ __typename: 'SiteDataDomains', id: string | null, title: string | null, summary: string | null, skills: string | null } | null> | null, projects: Array<{ __typename: 'SiteDataProjects', category: string | null, title: string | null, period: string | null, image: string | null, metricHighlight: string | null, background: string | null, role: string | null, approach: string | null, results: string | null, reflection: string | null } | null> | null, education: Array<{ __typename: 'SiteDataEducation', school: string | null, major: string | null, period: string | null, details: string | null } | null> | null, timeline: Array<{ __typename: 'SiteDataTimeline', date: string | null, type: string | null, title: string | null, organization: string | null, description: string | null } | null> | null, resumeWeb: { __typename: 'SiteDataResumeWeb', zhBio: string | null, enSummary: string | null } | null };
 
-export type ProductPartsFragment = { __typename: 'Product', title: string, type?: string | null, price?: number | null, published?: boolean | null, summary?: string | null, description?: string | null, image?: string | null, downloadUrl?: string | null, stock?: number | null };
+export type ProductPartsFragment = { __typename: 'Product', title: string, type: string | null, price: number | null, published: boolean | null, summary: string | null, description: string | null, image: string | null, downloadUrl: string | null, stock: number | null };
 
 export type SiteDataQueryVariables = Exact<{
-  relativePath: Scalars['String']['input'];
+  relativePath: string;
 }>;
 
 
-export type SiteDataQuery = { __typename?: 'Query', siteData: { __typename: 'SiteData', id: string, _sys: { __typename?: 'SystemInfo', filename: string, basename: string, hasReferences?: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string }, hero?: { __typename: 'SiteDataHero', name?: string | null, enName?: string | null, tagline?: string | null, subTagline?: string | null, avatar?: string | null, pdfUrl?: string | null, contacts?: { __typename: 'SiteDataHeroContacts', email?: string | null, phone?: string | null, phoneNote?: string | null, github?: string | null, linkedin?: string | null, job104?: string | null } | null } | null, domains?: Array<{ __typename: 'SiteDataDomains', id?: string | null, title?: string | null, summary?: string | null, skills?: string | null } | null> | null, projects?: Array<{ __typename: 'SiteDataProjects', category?: string | null, title?: string | null, period?: string | null, image?: string | null, metricHighlight?: string | null, background?: string | null, role?: string | null, approach?: string | null, results?: string | null, reflection?: string | null } | null> | null, education?: Array<{ __typename: 'SiteDataEducation', school?: string | null, major?: string | null, period?: string | null, details?: string | null } | null> | null, timeline?: Array<{ __typename: 'SiteDataTimeline', date?: string | null, type?: string | null, title?: string | null, organization?: string | null, description?: string | null } | null> | null, resumeWeb?: { __typename: 'SiteDataResumeWeb', zhBio?: string | null, enSummary?: string | null } | null } };
+export type SiteDataQuery = { siteData: { __typename: 'SiteData', id: string, _sys: { filename: string, basename: string, hasReferences: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string }, hero: { __typename: 'SiteDataHero', name: string | null, enName: string | null, tagline: string | null, subTagline: string | null, avatar: string | null, pdfUrl: string | null, contacts: { __typename: 'SiteDataHeroContacts', email: string | null, phone: string | null, phoneNote: string | null, github: string | null, linkedin: string | null, job104: string | null } | null } | null, domains: Array<{ __typename: 'SiteDataDomains', id: string | null, title: string | null, summary: string | null, skills: string | null } | null> | null, projects: Array<{ __typename: 'SiteDataProjects', category: string | null, title: string | null, period: string | null, image: string | null, metricHighlight: string | null, background: string | null, role: string | null, approach: string | null, results: string | null, reflection: string | null } | null> | null, education: Array<{ __typename: 'SiteDataEducation', school: string | null, major: string | null, period: string | null, details: string | null } | null> | null, timeline: Array<{ __typename: 'SiteDataTimeline', date: string | null, type: string | null, title: string | null, organization: string | null, description: string | null } | null> | null, resumeWeb: { __typename: 'SiteDataResumeWeb', zhBio: string | null, enSummary: string | null } | null } };
 
 export type SiteDataConnectionQueryVariables = Exact<{
-  before?: InputMaybe<Scalars['String']['input']>;
-  after?: InputMaybe<Scalars['String']['input']>;
-  first?: InputMaybe<Scalars['Float']['input']>;
-  last?: InputMaybe<Scalars['Float']['input']>;
-  sort?: InputMaybe<Scalars['String']['input']>;
-  filter?: InputMaybe<SiteDataFilter>;
+  before?: string | null | undefined;
+  after?: string | null | undefined;
+  first?: number | null | undefined;
+  last?: number | null | undefined;
+  sort?: string | null | undefined;
+  filter?: SiteDataFilter | null | undefined;
 }>;
 
 
-export type SiteDataConnectionQuery = { __typename?: 'Query', siteDataConnection: { __typename?: 'SiteDataConnection', totalCount: number, pageInfo: { __typename?: 'PageInfo', hasPreviousPage: boolean, hasNextPage: boolean, startCursor: string, endCursor: string }, edges?: Array<{ __typename?: 'SiteDataConnectionEdges', cursor: string, node?: { __typename: 'SiteData', id: string, _sys: { __typename?: 'SystemInfo', filename: string, basename: string, hasReferences?: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string }, hero?: { __typename: 'SiteDataHero', name?: string | null, enName?: string | null, tagline?: string | null, subTagline?: string | null, avatar?: string | null, pdfUrl?: string | null, contacts?: { __typename: 'SiteDataHeroContacts', email?: string | null, phone?: string | null, phoneNote?: string | null, github?: string | null, linkedin?: string | null, job104?: string | null } | null } | null, domains?: Array<{ __typename: 'SiteDataDomains', id?: string | null, title?: string | null, summary?: string | null, skills?: string | null } | null> | null, projects?: Array<{ __typename: 'SiteDataProjects', category?: string | null, title?: string | null, period?: string | null, image?: string | null, metricHighlight?: string | null, background?: string | null, role?: string | null, approach?: string | null, results?: string | null, reflection?: string | null } | null> | null, education?: Array<{ __typename: 'SiteDataEducation', school?: string | null, major?: string | null, period?: string | null, details?: string | null } | null> | null, timeline?: Array<{ __typename: 'SiteDataTimeline', date?: string | null, type?: string | null, title?: string | null, organization?: string | null, description?: string | null } | null> | null, resumeWeb?: { __typename: 'SiteDataResumeWeb', zhBio?: string | null, enSummary?: string | null } | null } | null } | null> | null } };
+export type SiteDataConnectionQuery = { siteDataConnection: { totalCount: number, pageInfo: { hasPreviousPage: boolean, hasNextPage: boolean, startCursor: string, endCursor: string }, edges: Array<{ cursor: string, node: { __typename: 'SiteData', id: string, _sys: { filename: string, basename: string, hasReferences: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string }, hero: { __typename: 'SiteDataHero', name: string | null, enName: string | null, tagline: string | null, subTagline: string | null, avatar: string | null, pdfUrl: string | null, contacts: { __typename: 'SiteDataHeroContacts', email: string | null, phone: string | null, phoneNote: string | null, github: string | null, linkedin: string | null, job104: string | null } | null } | null, domains: Array<{ __typename: 'SiteDataDomains', id: string | null, title: string | null, summary: string | null, skills: string | null } | null> | null, projects: Array<{ __typename: 'SiteDataProjects', category: string | null, title: string | null, period: string | null, image: string | null, metricHighlight: string | null, background: string | null, role: string | null, approach: string | null, results: string | null, reflection: string | null } | null> | null, education: Array<{ __typename: 'SiteDataEducation', school: string | null, major: string | null, period: string | null, details: string | null } | null> | null, timeline: Array<{ __typename: 'SiteDataTimeline', date: string | null, type: string | null, title: string | null, organization: string | null, description: string | null } | null> | null, resumeWeb: { __typename: 'SiteDataResumeWeb', zhBio: string | null, enSummary: string | null } | null } | null } | null> | null } };
 
 export type ProductQueryVariables = Exact<{
-  relativePath: Scalars['String']['input'];
+  relativePath: string;
 }>;
 
 
-export type ProductQuery = { __typename?: 'Query', product: { __typename: 'Product', id: string, title: string, type?: string | null, price?: number | null, published?: boolean | null, summary?: string | null, description?: string | null, image?: string | null, downloadUrl?: string | null, stock?: number | null, _sys: { __typename?: 'SystemInfo', filename: string, basename: string, hasReferences?: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string } } };
+export type ProductQuery = { product: { __typename: 'Product', id: string, title: string, type: string | null, price: number | null, published: boolean | null, summary: string | null, description: string | null, image: string | null, downloadUrl: string | null, stock: number | null, _sys: { filename: string, basename: string, hasReferences: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string } } };
 
 export type ProductConnectionQueryVariables = Exact<{
-  before?: InputMaybe<Scalars['String']['input']>;
-  after?: InputMaybe<Scalars['String']['input']>;
-  first?: InputMaybe<Scalars['Float']['input']>;
-  last?: InputMaybe<Scalars['Float']['input']>;
-  sort?: InputMaybe<Scalars['String']['input']>;
-  filter?: InputMaybe<ProductFilter>;
+  before?: string | null | undefined;
+  after?: string | null | undefined;
+  first?: number | null | undefined;
+  last?: number | null | undefined;
+  sort?: string | null | undefined;
+  filter?: ProductFilter | null | undefined;
 }>;
 
 
-export type ProductConnectionQuery = { __typename?: 'Query', productConnection: { __typename?: 'ProductConnection', totalCount: number, pageInfo: { __typename?: 'PageInfo', hasPreviousPage: boolean, hasNextPage: boolean, startCursor: string, endCursor: string }, edges?: Array<{ __typename?: 'ProductConnectionEdges', cursor: string, node?: { __typename: 'Product', id: string, title: string, type?: string | null, price?: number | null, published?: boolean | null, summary?: string | null, description?: string | null, image?: string | null, downloadUrl?: string | null, stock?: number | null, _sys: { __typename?: 'SystemInfo', filename: string, basename: string, hasReferences?: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string } } | null } | null> | null } };
+export type ProductConnectionQuery = { productConnection: { totalCount: number, pageInfo: { hasPreviousPage: boolean, hasNextPage: boolean, startCursor: string, endCursor: string }, edges: Array<{ cursor: string, node: { __typename: 'Product', id: string, title: string, type: string | null, price: number | null, published: boolean | null, summary: string | null, description: string | null, image: string | null, downloadUrl: string | null, stock: number | null, _sys: { filename: string, basename: string, hasReferences: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string } } | null } | null> | null } };
 
 export const SiteDataPartsFragmentDoc = gql`
     fragment SiteDataParts on SiteData {
@@ -881,5 +883,7 @@ export const queries = (
   const requester = generateRequester(client)
   return getSdk(requester)
 }
+
+export type { Exact };
 
   
