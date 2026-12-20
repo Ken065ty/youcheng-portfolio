@@ -1,0 +1,11 @@
+{
+  "title": "【示範】實體商品：金屬書籤",
+  "type": "physical",
+  "price": 250,
+  "published": true,
+  "summary": "CNC 加工金屬書籤（示範實體商品）。",
+  "description": "這是示範實體商品，用來預留實體商品欄位（庫存）。",
+  "image": "",
+  "downloadUrl": "",
+  "stock": 10
+}

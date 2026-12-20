@@ -1,0 +1,74 @@
+fragment SiteDataParts on SiteData {
+  __typename
+  hero {
+    __typename
+    name
+    enName
+    tagline
+    subTagline
+    avatar
+    pdfUrl
+    contacts {
+      __typename
+      email
+      phone
+      phoneNote
+      github
+      linkedin
+      job104
+    }
+  }
+  domains {
+    __typename
+    id
+    title
+    summary
+    skills
+  }
+  projects {
+    __typename
+    category
+    title
+    period
+    image
+    metricHighlight
+    background
+    role
+    approach
+    results
+    reflection
+  }
+  education {
+    __typename
+    school
+    major
+    period
+    details
+  }
+  timeline {
+    __typename
+    date
+    type
+    title
+    organization
+    description
+  }
+  resumeWeb {
+    __typename
+    zhBio
+    enSummary
+  }
+}
+
+fragment ProductParts on Product {
+  __typename
+  title
+  type
+  price
+  published
+  summary
+  description
+  image
+  downloadUrl
+  stock
+}

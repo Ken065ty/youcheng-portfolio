@@ -1,0 +1,11 @@
+{
+  "title": "【示範】Python 設備故障預測入門範本",
+  "type": "digital",
+  "price": 299,
+  "published": true,
+  "summary": "機器學習預測設備故障的 Notebook 與範例資料（示範商品）。",
+  "description": "這是示範商品。\n\n包含：資料前處理、特徵工程、模型訓練與評估的範例程式。",
+  "image": "",
+  "downloadUrl": "",
+  "stock": null
+}

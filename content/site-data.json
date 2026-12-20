@@ -1,0 +1,183 @@
+{
+  "hero": {
+    "name": "林宥丞",
+    "enName": "You-Cheng Lin",
+    "tagline": "機械為骨、電子為經、資訊為魂的跨域工程師",
+    "subTagline": "國立高雄科技大學機械工程系雙主修電子工程系，並修習台積電半導體學程。具備 CNC 精密加工、無塵室晶圓檢測與 Python 數據分析實戰經驗，致力於將傳統機械維護轉型為數據驅動的智慧製造。",
+    "avatar": "/images/avatar.jpg",
+    "pdfUrl": "/resume.pdf",
+    "contacts": {
+      "email": "C114142135@nkust.edu.tw",
+      "phone": "0970-479-511",
+      "github": "https://github.com/Ken065ty",
+      "linkedin": "https://www.linkedin.com/in/you-cheng-lin-581479419/",
+      "job104": "https://pda.104.com.tw/profile/share/jMUOli1OBR5Z2CwYSTkCLm7qFd7YwS7u",
+      "phoneNote": "週一至週五晚上 8 點前可能有事，不一定能接聽；歡迎先以 Email 聯繫"
+    }
+  },
+  "domains": [
+    {
+      "id": "mech",
+      "title": "機械設計與精密製造",
+      "summary": "具備雙丙級工具機實作與初級機械設計工程師認證，熟悉公差配合、CAD/SolidWorks 建模與精密量測。",
+      "skills": "AutoCAD, SolidWorks, CNC車銑床, 氣壓控制, 精密量測"
+    },
+    {
+      "id": "semi",
+      "title": "半導體製程與設備",
+      "summary": "修習台積電半導體學程，具備日月光無塵室 OVI/AOI 檢驗與日傳 1,500 盤晶圓載具零失誤實戰經驗。",
+      "skills": "台積電半導體學程, OVI/AOI光學檢測, 碳足跡盤查, 半導體元件"
+    },
+    {
+      "id": "info",
+      "title": "資訊自動化與 AI 應用",
+      "summary": "結合 Python、C# 與 Azure AI 認證，開發履歷智能篩選系統與設備故障預測模型，具備 GitHub 團隊協作能力。",
+      "skills": "Python, C#, Flask, Pandas/NLTK, Azure AI Fundamentals, GitHub"
+    }
+  ],
+  "projects": [
+    {
+      "category": "機械設計",
+      "title": "車床丙級技術士檢定實習（S45C 精密配合件加工）",
+      "period": "高中機械科實作",
+      "image": "/images/lathe.jpg",
+      "metricHighlight": "公差 ±0.05 mm 內 / 錐度接觸率 > 40%",
+      "background": "針對國家級車床丙級技術士檢定（題號 302、303、305、306），需在限時 4 小時內將 Ø45×150 mm 的 S45C 中碳鋼加工為具備外徑、1:5 錐度、M20×2 螺紋與套筒配合的精密工件。",
+      "role": "獨立加工操作員與品質自檢負責人。",
+      "approach": "擬定車削工序與刀具配置，利用週六加練時間進行全真模擬；針對夾持偏心問題重新校正四爪夾頭與尾座中心，並透過紅丹粉測試錐度接觸面積與分厘卡即時量測公差。",
+      "results": "達成最嚴尺寸公差 ±0.05 mm 內，錐度配合接觸率穩定突破 40% 及格門檻，順利考取車床丙級與機械加工丙級雙證照。",
+      "reflection": "練習初期曾因 302 工件超差補料重做及槽刀斷裂延誤進度，加上現場刀具歸位混亂曾耗時尋找刀柄與六角扳手；深刻體會「現場 5S 管理、夾持剛性與備料紀律」與切削技術同等重要。"
+    },
+    {
+      "category": "機械設計",
+      "title": "史特林引擎設計與製造",
+      "period": "大一・機械製造實習（5人團隊）",
+      "image": "/images/stirling.jpg",
+      "metricHighlight": "加熱 147 秒啟動 / 最高 72 RPM",
+      "background": "為了驗證外燃機熱氣循環原理並整合機構設計與傳統工具機實作，5 人團隊需從零設計並製造出一台可穩定運轉的史特林引擎。",
+      "role": "機構設計、2D 工程圖繪製，並支援車床與銑床零件加工。",
+      "approach": "使用 AutoCAD 完成曲軸連桿、飛輪與氣缸零件尺寸及公差標註；加工階段協作操作車銑床，並針對最關鍵的動力活塞進行手工砂紙微米級研磨與反覆氣密調校。",
+      "results": "成功完成全組件組裝並克服冷熱端氣體膨脹與活塞摩擦阻力平衡，使引擎在酒精燈加熱 147 秒下達成穩定連續運轉，實測最高轉速可達 72 RPM。",
+      "reflection": "史特林引擎對氣密性極度敏感，活塞過緊會卡死、過鬆則漏氣失壓。這次經驗讓我理解圖面公差標註必須直接對應現場加工與組裝的容許誤差，設計端必須預留調校裕度。"
+    },
+    {
+      "category": "機械設計",
+      "title": "差動滑輪省力機構設計",
+      "period": "大學・靜力學專題（9人團隊）",
+      "image": "/images/pulley.jpg",
+      "metricHighlight": "機械利益 13.51 倍 / 實測拉力 148 N",
+      "background": "針對缺乏電力與油壓機具的古蹟遺址修復情境，需設計一套純人力操作的省力吊掛機構，目標將 2,000 N 重的石碑垂直提升 2 m，且單人平均施力須 ≤ 200 N（機械利益 MA > 10、機械效率 η > 70%）。",
+      "role": "實驗數據採集、誤差分析與機構校準報告撰寫。",
+      "approach": "依據力矩平衡公式 MA = 2R ÷ (R - r) 選定定滑輪半徑 R = 15.0 cm、r = 13.5 cm，使用 SolidWorks 建立 3D 模型驗證結構干涉，並進行實物負載測試與摩擦力矩量測。",
+      "results": "實測平均拉力為 148 N（優於 200 N 目標，理論值 100 N），實際機械利益達 13.51 倍（超越 MA > 10 指標），實際機械效率為 67.6%，且在 2,000 N 負載下具備安全自鎖特性。",
+      "reflection": "實測效率略低於 70% 預期，經誤差紀錄分析發現主因為軸心磨損與尼龍繩滑動摩擦消耗了 48 N 拉力；後續設計若改用硬化鋼軸承並以鏈條取代尼龍繩，預估效率可提升至 75% 以上。"
+    },
+    {
+      "category": "半導體",
+      "title": "12 吋晶圓製程碳足跡盤查與減碳分析",
+      "period": "台積電半導體學程專題（5人團隊）",
+      "image": "/images/carbon.jpg",
+      "metricHighlight": "超純水減量 99% / 電力降低 63%",
+      "background": "因應半導體產業淨零排放趨勢，5 人小組針對 12 吋晶圓製造的閘極模組（Gate-to-Gate，涵蓋薄膜、離子植入、退火、黃光、蝕刻等核心製程）進行溫室氣體排放盤查與熱點改善。",
+      "role": "負責前面專題背景與盤查架構概述，以及最後三項關鍵減碳改善方案的效益評估與數據建模。",
+      "approach": "完整盤查第 37 至 69 道共 33 道製程的電力、超純水、化學品與特殊氣體活動數據，對照環境部碳足跡資訊網、IPCC AR6 與能源署係數計算碳排，鎖定高碳排熱點提出製程設備改善方案。",
+      "results": "精準定位最高碳排熱點為「第 44 道 CVD 沉積」（8,174.9 kg CO2e，CH4 佔 79%）與「食人魚溶液清洗」（約 4,000 kg CO2e/道）；三項改善方案使單片晶圓電力用量由 134.6 降至 50 kWh（減幅 63%）、超純水由 94,450 降至 450 L（減量逾 99%）、HMDS 減碳 106.11 kg CO2e/片，微影範疇三預期降約 20%。",
+      "reflection": "透過製程數據量化才發現，半導體碳排熱點高度集中於特定氣體（如甲烷）與高耗水清洗站別；工程師在設計設備與製程參數時，導入閉環回收與機台休眠邏輯能同時降低廠務成本與環境負荷。"
+    },
+    {
+      "category": "資訊相關",
+      "title": "精簡菁揀：白箱式高潛力人才篩選平台",
+      "period": "資訊理論課程專題（5人團隊）",
+      "image": "/images/talent-platform.jpg",
+      "metricHighlight": "13 秒處理 500 份履歷 / 白箱自訂權重",
+      "background": "傳統人資人工檢視大量履歷耗時且主觀，而市面黑箱 AI 篩選工具缺乏透明度，導致企業難以依不同職缺需求動態調整評估標準。",
+      "role": "專題組長，負責跨組員任務協調、GitHub 版本控制與開發進度管理，並統籌系統架構與商業模式簡報。",
+      "approach": "採用 Python、Flask 與 Pandas 建構 Web 應用，結合 NLTK 自然語言處理抓取履歷關鍵字，並設計 JSON 設定檔介面，讓 HR 可自訂學歷、技能等權重指標，產出透明可排序的候選人評分報表與 SaaS 階梯計費架構。",
+      "results": "完成可運作之網頁原型，實測批次處理 500 份履歷僅需 13 秒即可完成關鍵字解析與加權排名，相較人工逐份審閱大幅縮短初篩工時。",
+      "reflection": "擔任組長管理 GitHub 開發流程時，體會到先定義好 JSON 資料格式與前後端 API 介面，能有效避免多人協作時的程式衝突；未來可進一步導入語意向量比對（Embedding）以補強純關鍵字匹配的限制。"
+    }
+  ],
+  "education": [
+    {
+      "school": "國立高雄科技大學 (NKUST)",
+      "major": "機械工程系（四技）｜雙主修：電子工程系｜修習：台積電半導體學程",
+      "period": "2025/09 - 2029/06（在學中）",
+      "details": "跨域修習工程力學、熱力學、電子學、半導體元件、資訊安全與機器學習微學分，建立機電整合與半導體設備除錯之全棧基礎。"
+    },
+    {
+      "school": "臺中市立臺中工業高級中等學校 (TCIVS)",
+      "major": "機械科",
+      "period": "2022/08 - 2025/06",
+      "details": "台灣省立八大省工之一，紮實掌握 CNC 數值控制加工、車銑床實作、氣液壓控制、精密量測與 AutoCAD 工程製圖。"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026/06 - 2026/08",
+      "type": "工讀實習",
+      "title": "生產助理員（晶圓載具傳送與 OVI/AOI 視覺檢驗）",
+      "organization": "日月光半導體製造股份有限公司（楠梓廠）",
+      "description": "操作自動化/半自動化設備每日完成逾 1,500 盤晶片載具傳送，嚴格執行雙重核對維持「零掉落、零刮傷、零混料」紀錄；熟悉逾 20 種封裝瑕疵代碼（Defect Codes），達成每盤 5 分鐘精準複檢效率。"
+    },
+    {
+      "date": "2026/03",
+      "type": "專業證照",
+      "title": "工具機機械設計工程師－初級能力鑑定 & 初級機械工程師能力鑑定",
+      "organization": "經濟部產業人才能力鑑定 (iPAS)",
+      "description": "驗證機械結構設計、公差配合與工程製圖專業能力。"
+    },
+    {
+      "date": "2025/10 - 2026/07",
+      "type": "工讀實習",
+      "title": "機械工程學系辦公室工讀生",
+      "organization": "國立高雄科技大學",
+      "description": "負責系辦日常行政文書支援、會議室與教學設備維護、機具報修協調與活動海報製作。"
+    },
+    {
+      "date": "2025/11",
+      "type": "專業證照",
+      "title": "Microsoft Certified: Azure AI Fundamentals (AI-900)",
+      "organization": "Microsoft",
+      "description": "掌握機器學習、電腦視覺與自然語言處理核心概念與雲端 AI 應用架構。"
+    },
+    {
+      "date": "2025/10 - 2025/12",
+      "type": "社團與志工",
+      "title": "教育部數位學伴（大學伴遠距課輔志工）",
+      "organization": "國立高雄科技大學 × 教育部",
+      "description": "為偏鄉與國小學童進行一對一線上教學，獨立編製數位教材並追蹤每週學習成效，培養高度耐心與跨世代溝通能力。"
+    },
+    {
+      "date": "2025/09 - 2026/06",
+      "type": "領導幹部",
+      "title": "班級輔導股長（連續三學期） & 機械系系學會實習幹部",
+      "organization": "國立高雄科技大學",
+      "description": "連續三學期擔任輔導股長協調班務；參與籌辦寒假高中生機械營與八系聯合聖誕晚會，負責跨系會議協調與現場動線管理。"
+    },
+    {
+      "date": "2025/06 - 2025/08",
+      "type": "工讀實習",
+      "title": "門市工讀生",
+      "organization": "7-Eleven",
+      "description": "負責 POS 結帳帳務核對、先進先出 (FIFO) 庫存管理與突發客訴應對，磨練高壓環境下的冷靜與執行力。"
+    },
+    {
+      "date": "2024/09 - 2025/05",
+      "type": "社團與志工",
+      "title": "社會服務社 社長 / 副社長",
+      "organization": "臺中市立臺中工業高級中等學校",
+      "description": "帶領逾 40 名社員前往養老院進行長者關懷服務與手語教學，統籌社團活動企劃與校方行政溝通。"
+    },
+    {
+      "date": "2023/08 - 2025/05",
+      "type": "工讀實習",
+      "title": "衛生組校園環境工讀生（近兩年）",
+      "organization": "臺中市立臺中工業高級中等學校",
+      "description": "連續服務近兩年，負責全校大型資材與環境清運管理，展現高度責任感、體能耐力與工作穩定性。"
+    }
+  ],
+  "resumeWeb": {
+    "zhBio": "我畢業於台中高工機械科，目前就讀於國立高雄科技大學機械工程系，並已通過雙主修電子工程系，同時修習台積電半導體學程。我深知未來的工業界是機電整合與智慧製造的天下，因此我從基礎的 CNC 加工、氣壓控制與精密量測，跨足到半導體元件與資訊理論。這種「機械為骨、電子為經、資訊為魂」的學習路徑，讓我能以更全面的視角解決工程與設備問題。\n\n在資訊與 AI 領域，我考取了 Microsoft Certified: Azure AI Fundamentals，具備 C# 與 Python 程式基礎，曾擔任「精簡菁揀：高潛力人才篩選平台」專題組長，帶領團隊在 GitHub 上協作並達成 13 秒處理 500 份履歷的實測效能；亦曾完成「運用機器學習預測設備故障」專案，致力於將傳統機械維護轉型為數據驅動的預防性維護。\n\n實務歷練方面，我擁有超過兩年的校園與服務業工讀經驗，並於 2026 年暑期在日月光半導體擔任生產助理員，負責每日逾 1,500 盤晶圓載具傳送與 OVI/AOI 光學複檢，達成零掉落、零刮傷與零混料的品質紀錄。此外，我多次擔任班級輔導股長、社團社長與專題組長，具備民主溝通與關鍵時刻補位承擔的領導特質。",
+    "enSummary": "I graduated from the Mechanical Engineering program at Taichung Industrial High School (TCIVS), mastering CNC machining, pneumatic control, and AutoCAD drafting. Currently pursuing a B.S. in Mechanical Engineering with a double major in Electronic Engineering at National Kaohsiung University of Science and Technology (NKUST), I am also enrolled in the TSMC Semiconductor Program. Combining mechanical intuition with electronic logic and programming skills (Python, C#, Azure AI certified), I bridge traditional hardware engineering with data-driven preventive maintenance. My hands-on experience includes zero-defect wafer carrier handling (1,500+ trays/day) and OVI/AOI visual inspection at ASE Semiconductor, as well as leading cross-functional engineering and software projects."
+  }
+}
