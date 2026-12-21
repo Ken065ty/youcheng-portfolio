@@ -3,16 +3,16 @@
     "name": "林宥丞",
     "enName": "You-Cheng Lin",
     "tagline": "機械為骨、電子為經、資訊為魂的跨域工程師",
-    "subTagline": "國立高雄科技大學機械工程系雙主修電子工程系，並修習台積電半導體學程。具備 CNC 精密加工、無塵室晶圓檢測與 Python 數據分析實戰經驗，致力於將傳統機械維護轉型為數據驅動的智慧製造。",
+    "subTagline": "國立高雄科技大學機械工程系雙主修電子工程系，並修習台積電半導體學程。具備 CNC 精密加工、無塵室晶圓外觀檢測與 Python 數據分析實戰經驗，致力於將傳統機械維護轉型為數據驅動的智慧製造。",
     "avatar": "/images/avatar.jpg",
     "pdfUrl": "/resume.pdf",
     "contacts": {
       "email": "C114142135@nkust.edu.tw",
       "phone": "0970-479-511",
+      "phoneNote": "週一至週五晚上 8 點前可能有事，不一定能接聽；歡迎先以 Email 聯繫",
       "github": "https://github.com/Ken065ty",
       "linkedin": "https://www.linkedin.com/in/you-cheng-lin-581479419/",
-      "job104": "https://pda.104.com.tw/profile/share/jMUOli1OBR5Z2CwYSTkCLm7qFd7YwS7u",
-      "phoneNote": "週一至週五晚上 8 點前可能有事，不一定能接聽；歡迎先以 Email 聯繫"
+      "job104": "https://pda.104.com.tw/profile/share/jMUOli1OBR5Z2CwYSTkCLm7qFd7YwS7u"
     }
   },
   "domains": [
