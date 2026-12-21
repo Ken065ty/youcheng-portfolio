@@ -1,0 +1,10 @@
+{
+  "title": "IC碳盾",
+  "type": "digital",
+  "price": 0,
+  "published": true,
+  "summary": "半導體供應鏈碳排放資料安全與 AI 異常偵測系統",
+  "description": "想像一間半導體工廠，每年都必須整理大量碳排放資料，並將資料提供給上下游合作廠商。但是，當資料越來越多，人工檢查就越來越困難。\n我們採用零信任（Zero Trust）架構，每次資料傳輸都必須經過身分驗證與授權確認，確保只有合法裝置能夠存取 Gateway，並防止資料在傳輸過程中遭到竊取或竄改。\n管理員帳號:admin 密碼:123456789123\n供應商帳號:supplier01 密碼:123456789123",
+  "image": "/images/螢幕擷取畫面-2026-12-21-145719.png",
+  "downloadUrl": "https://carbon-guard.onrender.com/"
+}
